@@ -1,0 +1,4 @@
+Tổng số hiệp đã chơi: 2
+Số hiệp thắng: 1
+Số hiệp thua: 1
+Số hiệp hòa: 0
